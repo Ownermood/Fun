@@ -1,0 +1,5 @@
+onlinesim_bot/data/
+onlinesim_bot/token.txt
+.env
+__pycache__/
+*.pyc
